@@ -1,0 +1,22 @@
+---
+- myStudents:
+  - name: Anil
+    phone: 890
+    address:
+      doorno: 01
+      streetno: 02
+      pincode:  500093 
+
+  - name: Manisha
+    phone: 8900
+    address: 
+      doorno: 01
+      streetno: 02
+      pincode:  500093
+
+  - name: Namita
+    phone: 7890
+    address: 
+      doorno: 01
+      streetno: 02
+      pincode:  500093
